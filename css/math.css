@@ -1,0 +1,17 @@
+:root{
+    --bg-color:#DAE3E5;
+    --frst:#00171F;
+    --scd:#003459;
+}
+body{
+    background-color: var(--bg-color);
+}
+.offcanvas-body{
+    background-color: var(--bg-color);
+}
+.navbar{
+    height: 100px;
+}
+.navbar-brand{
+    font-size: 50px;
+}
